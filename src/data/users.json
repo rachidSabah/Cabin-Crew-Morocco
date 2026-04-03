@@ -1,0 +1,20 @@
+[
+  {
+    "id": "admin-001",
+    "name": "Rachid Sabah",
+    "email": "admin@cabincrew.ma",
+    "role": "admin",
+    "passwordHash": "$2b$12$jJqZeQ..WlNm7BNqkjfX7.tqe4.aw7/HfjRZ/QDhN9IngVieZIU.W",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "editor-001",
+    "name": "Content Editor",
+    "email": "editor@cabincrew.ma",
+    "role": "editor",
+    "passwordHash": "$2b$12$BCFensRta0rl3QzEqVAeZu.pBkA4BMtV1bygPrccslHS7VYOeF0PG",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  }
+]
